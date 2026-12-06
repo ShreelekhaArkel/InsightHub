@@ -89,6 +89,9 @@ Building and evaluating machine learning prediction models.
 Developing an interactive dashboard using Streamlit.
 
 Internship: SkillMe Data Science Internship
+
 Project: InsightHub – Interactive Data Intelligence & ML Dashboard
+
 Week: 1 of 4
+
 Intern: Shreelekha Arkel
