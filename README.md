@@ -89,3 +89,24 @@ Building and evaluating machine learning prediction models.
 Developing an interactive dashboard using Streamlit.
 
 
+# SkillMe Data Science Internship – Week 2
+
+## Project: Titanic Data Cleaning and Feature Engineering
+
+### Tasks Completed
+- Handled missing values using median and mode imputation.
+- Removed the deck column due to excessive missing values.
+- Created family_size and is_alone features.
+- Applied one-hot encoding to categorical variables.
+- Detected fare outliers using the IQR method.
+- Repeated survival analysis on cleaned data.
+
+### Final Dataset
+- Rows: 891
+- Columns: 19
+- Missing values: 0
+- Fare outliers detected: 116 (retained)
+
+### Tools Used
+Python, Pandas, Matplotlib, Seaborn, Google Colab.
+
