@@ -1,112 +1,150 @@
 # InsightHub: Interactive Data Intelligence & ML Dashboard
-## Week 1 – Titanic Dataset Exploration
 
-### 1. Project Overview
-This project is part of my SkillMe Data Science Internship. The objective of Week 1 is to explore the Titanic dataset using Python and Pandas, understand its structure, identify missing values, analyze passenger survival patterns and create meaningful visualizations.
+An end-to-end Data Science project developed as part of my **SkillMe Data Science Virtual Internship**.
 
-### 2. Objectives
-- Load and explore the Titanic dataset.
-- Understand dataset columns and data types.
-- Identify missing values.
-- Calculate survival rates based on passenger class and sex.
-- Visualize passenger age distribution and survival rates.
+InsightHub aims to transform raw datasets into meaningful insights through data analysis, data preprocessing, machine learning, and interactive visualizations.
 
-### 3. Dataset Information
-- **Dataset:** Titanic Dataset
-- **Source:** Seaborn built-in dataset (`sns.load_dataset('titanic')`)
-- **Total Records:** 891 passengers
-- **Target Column:** `survived`
-- **Target Values:**
-  - 0 – Did not survive
-  - 1 – Survived
+The project is being developed progressively, with each week focusing on a different stage of the data science workflow.
 
-### 4. Technologies and Libraries Used
-- Python
-- Pandas – Data manipulation and analysis
-- NumPy – Numerical operations
-- Matplotlib – Data visualization
-- Seaborn – Dataset loading and visualization
+---
 
-### 5. Exploratory Data Analysis
-The following Pandas functions were used:
-- `df.head()` – Display the first five records.
-- `df.info()` – Understand columns and data types.
-- `df.describe()` – Generate descriptive statistics.
-- `df.isnull().sum()` – Identify missing values.
-- `groupby()` – Compare survival rates by passenger class and sex.
+## Project Overview
 
-### 6. Key Findings
-1. First-class passengers had the highest survival rate of approximately 62.96%, followed by second class (47.28%) and third class (24.24%).
-2. Female passengers had a survival rate of 74.20%, compared to 18.89% among male passengers.
-3. The average passenger age was approximately 29.7 years.
-4. Passenger class and sex were associated with different survival rates.
+Data plays an important role in understanding patterns, identifying trends, and making informed decisions.
 
-### 7. Visualizations
-The project includes the following charts:
-- Survival Rate by Passenger Class – Bar Chart.
-- Passenger Age Distribution – Histogram.
+InsightHub focuses on applying practical data science techniques to real-world datasets. Starting with Exploratory Data Analysis (EDA), the project will gradually expand towards data cleaning, feature engineering, machine learning model development, and interactive dashboard creation.
 
-### 8. Project Structure
+## Project Objectives
+
+- Explore and understand real-world datasets.
+- Perform Exploratory Data Analysis (EDA).
+- Identify and handle missing and inconsistent data.
+- Apply feature engineering and data preprocessing techniques.
+- Build and evaluate machine learning models.
+- Develop interactive data visualizations and dashboards.
+- Present meaningful insights through data-driven analysis.
+
+## Technologies & Tools
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine learning |
+| Google Colab | Notebook development |
+| GitHub | Version control and project management |
+| Streamlit | Interactive dashboard development |
+
+## Dataset
+
+**Initial Dataset:** Titanic Dataset
+
+**Source:** Seaborn built-in dataset
+
+```python
+import seaborn as sns
+
+df = sns.load_dataset('titanic')
+```
+
+The dataset contains passenger information such as age, sex, passenger class, fare, family details, and survival status.
+
+It is used to explore passenger survival patterns and practice data science techniques.
+
+## Weekly Project Progress
+
+This repository is organized into separate folders to maintain the progress and deliverables of each internship week.
+
+| Week | Project Milestone | Status |
+|---|---|---|
+| Week 1 | Titanic Dataset Exploration (EDA) | Completed |
+| Week 2 | Data Cleaning & Feature Engineering | Completed |
+| Week 3 | Machine Learning Model Development | Upcoming |
+| Week 4 | Interactive Dashboard Development | Upcoming |
+
+*Further milestones will be added as the project progresses.*
+
+## Repository Structure
+
 ```text
 InsightHub/
 │
-├── InsightHub_Week1_Titanic_Analysis.ipynb
 ├── README.md
 │
-└── charts/
-    ├── survival_by_class.png
-    └── passenger_age_distribution.png
+├── Week1_Titanic_EDA/
+│   ├── InsightHub_Week1_Titanic_Analysis.ipynb
+│   └── charts/
+│       ├── survival_by_class.png
+│       └── passenger_age_distribution.png
+│
+├── Week2_Data_Cleaning/
+│   ├── SkillMe_Week2_Titanic_Data_Cleaning.ipynb
+│   ├── data/
+│   │   └── titanic_clean.csv
+│   └── charts/
+│       └── fare_boxplot.png
+│
+├── Week3_Machine_Learning/
+│
+└── Week4_Dashboard/
 ```
 
-### 9. How to Run the Project
+## How to Run the Project
 
-Download or clone the project repository.
+1. Clone or download this repository.
 
-Open Google Colab at https://colab.research.google.com/.
+```bash
+git clone https://github.com/YOUR_USERNAME/InsightHub.git
+```
 
-Upload InsightHub_Week1_Titanic_Analysis.ipynb.
+2. Open [Google Colab](https://colab.research.google.com/).
 
-Ensure the required libraries are installed:
+3. Upload the required Jupyter Notebook (`.ipynb`) from the respective weekly folder.
 
-!pip install pandas numpy matplotlib seaborn
+4. Install the required libraries:
 
-Run all notebook cells from top to bottom.
+```python
+!pip install pandas numpy matplotlib seaborn scikit-learn
+```
 
-View the analysis results and generated visualizations.
+5. Run all notebook cells from top to bottom.
 
-### 10. Conclusion
+6. Explore the analysis, outputs, and visualizations.
 
-This project provided practical experience in Exploratory Data Analysis (EDA) using Python. I learned how to inspect datasets, identify missing values, perform grouping operations and create visualizations. The analysis helped me understand the relationship between passenger characteristics and survival rates on the Titanic.
+## Future Scope
 
-### 11. Future Scope
+The project will be expanded in upcoming weeks to include:
 
-The project will be extended in the upcoming internship weeks by:
+- Machine learning model development and evaluation.
+- Feature selection and model optimization.
+- Predictive analytics using suitable machine learning algorithms.
+- Interactive dashboards using Streamlit.
+- Clear visualization of analytical results and model predictions.
 
-Cleaning missing values and engineering new features.
+## Learning Outcomes
 
-Building and evaluating machine learning prediction models.
+Through this project, I aim to gain practical experience in:
 
-Developing an interactive dashboard using Streamlit.
+- Data analysis and preprocessing.
+- Python programming for data science.
+- Feature engineering and machine learning.
+- Data visualization and interpretation.
+- End-to-end project development.
+- Using GitHub for project documentation and version control.
 
+## Acknowledgement
 
-# SkillMe Data Science Internship – Week 2
+This project is being developed as part of the **SkillMe Data Science Virtual Internship**.
 
-## Project: Titanic Data Cleaning and Feature Engineering
+The project reflects my continuous learning and practical application of data science concepts through weekly milestones.
 
-### Tasks Completed
-- Handled missing values using median and mode imputation.
-- Removed the deck column due to excessive missing values.
-- Created family_size and is_alone features.
-- Applied one-hot encoding to categorical variables.
-- Detected fare outliers using the IQR method.
-- Repeated survival analysis on cleaned data.
+---
 
-### Final Dataset
-- Rows: 891
-- Columns: 19
-- Missing values: 0
-- Fare outliers detected: 116 (retained)
+**Project:** InsightHub – Interactive Data Intelligence & ML Dashboard
 
-### Tools Used
-Python, Pandas, Matplotlib, Seaborn, Google Colab.
+**Domain:** Data Science & Machine Learning
 
+**Internship:** SkillMe Data Science Virtual Internship
